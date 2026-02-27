@@ -29,7 +29,13 @@ A small learning project that I stumbled over on roadmap.sh, its a simple implem
 
 1. Clone this repository to your local machine
 
-2. Run it using:
+2. cd to it
+
+```bash
+   cd CachingProxy
+```
+
+3. Run it using:
 
 ```bash
    go run main.go --port 8080 --origin http://localhost:8081
