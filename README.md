@@ -1,6 +1,6 @@
 # CachingProxy
 
-A small learning project that I stumbled over on roadmap.sh, its a simple implementation of an in-memory cache coupled with a simple proxy. Requests get forwarded to an origin URL if there is no cache hit and otherwise the cached value is served. There are also tests for all components, these were largely written with AI but proved very valuable from the start. I used this in another project as well, where I need to serve a lot of images, it was not necessarily needed there but the Caching Proxy handled this stress test very well.
+A small learning project that I stumbled over on roadmap.sh(https://roadmap.sh/projects/caching-server), its a simple implementation of an in-memory cache coupled with a simple proxy. Requests get forwarded to an origin URL if there is no cache hit and otherwise the cached value is served. There are also tests for all components, these were largely written with AI but proved very valuable from the start. I used this in another project as well, where I need to serve a lot of images, it was not necessarily needed there but the Caching Proxy handled this stress test very well.
 
 ## Features
 
